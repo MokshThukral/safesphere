@@ -58,7 +58,7 @@ export default function AuthProvider({ children }: { children: ReactNode }) {
     if (loading) return;
     const isPublic = PUBLIC.includes(pathname);
     if (!user && !isPublic) router.replace('/login');
-    if (user && isPublic) router.replace('/dashboard');
+    if (user && isPublic && pathname !== '/') router.replace('/dashboard');
   }, [user, loading, pathname, router]);
 
   const login = (token: string, userData: any) => {
