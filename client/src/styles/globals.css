@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased transition-colors duration-200;
+  }
+  .dark body, html.dark body {
+    @apply bg-[#13151f] text-gray-100;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-gray-300 dark:bg-gray-700 rounded-full; }
+}
+
+@layer components {
+  .btn-primary { @apply bg-accent text-white px-4 py-2.5 rounded-xl hover:bg-accent-dark transition-all font-medium text-sm shadow-sm; }
+  .btn-danger { @apply bg-danger text-white px-4 py-2.5 rounded-xl hover:bg-red-600 transition-all font-medium text-sm; }
+  .btn-success { @apply bg-success text-white px-4 py-2.5 rounded-xl hover:bg-green-600 transition-all font-medium text-sm; }
+  .btn-ghost { @apply bg-transparent text-gray-600 dark:text-gray-400 px-4 py-2.5 rounded-xl hover:bg-gray-100 dark:hover:bg-white/5 transition-all font-medium text-sm; }
+
+  .card {
+    @apply bg-white dark:bg-[#1e2030] rounded-2xl shadow-sm border border-gray-100 dark:border-white/5 p-5 transition-colors;
+  }
+  .stat-card {
+    @apply bg-white dark:bg-[#1e2030] rounded-2xl p-5 border border-gray-100 dark:border-white/5 shadow-sm transition-colors;
+  }
+  .input {
+    @apply w-full px-4 py-2.5 bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-xl text-sm
+           focus:ring-2 focus:ring-accent/30 focus:border-accent outline-none transition-all
+           text-gray-900 dark:text-gray-100 placeholder:text-gray-400 dark:placeholder:text-gray-500;
+  }
+  .badge { @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold; }
+}
