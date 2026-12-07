@@ -23,7 +23,6 @@ npm run dev
 
 **Server:** http://localhost:5000  
 **Client:** http://localhost:3000  
-**Default Login:** arjun@safesphere.in / password123
 
 ## Pages
 
