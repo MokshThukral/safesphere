@@ -116,21 +116,7 @@ export default function LoginPage() {
             <Link href="/signup" className="text-accent font-semibold hover:underline">Create one</Link>
           </p>
 
-          {/* Demo credentials */}
-          <div className="mt-8 p-4 bg-indigo-50 border border-indigo-100 rounded-xl">
-            <p className="text-xs font-semibold text-indigo-700 mb-2">Demo Credentials</p>
-            <div className="text-xs text-indigo-600 space-y-1">
-              <p><span className="text-indigo-400">Email:</span> mokshthukral1@gmail.com</p>
-              <p><span className="text-indigo-400">Password:</span> password123</p>
-            </div>
-            <button
-              type="button"
-              onClick={() => { setForm({ email: 'mokshthukral1@gmail.com', password: 'password123' }); }}
-              className="mt-2 text-xs text-accent font-medium hover:underline"
-            >
-              Fill demo credentials
-            </button>
-          </div>
+
         </div>
       </div>
     </div>
